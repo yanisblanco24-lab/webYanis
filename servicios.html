@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Maquillajes de Expobelleza - Servicios</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  </head>
+  <body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Maquillajes de Expobelleza</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="quienes-somos.html">Nosotros sabemos</a></li>
+            <li class="nav-item"><a class="nav-link active" href="servicios.html">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+            <li class="nav-item"><a class="nav-link" href="mapa.html">Mapa</a></li>
+            <li class="nav-item"><a class="nav-link" href="videos.html">Videos</a></li>
+            <li class="nav-item"><a class="nav-link" href="creadores.html">Creadores</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container mt-5 mb-5">
+      <h2 class="text-center mb-4">Nuestros Servicios Profesionales</h2>
+      <div class="card-group">
+        
+        <div class="card m-2 border rounded shadow-sm">
+          <img src="https://maquillaje-profesional.com.mx/wp-content/uploads/2015/02/maquillaje-para-eventos-sociales.jpg" class="card-img-top" alt="Maquillaje Social" style="height: 220px; object-fit: cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-capitalize">Maquillaje para Eventos Sociales</h5>
+            <p class="card-text">El maquillaje para eventos sociales es una forma de resaltar tu belleza y destacar en ocasiones especiales.</p>
+            <p class="card-text"><small class="text-body-secondary">Ideal para bodas, quinceañeras y galas.</small></p>
+            <button type="button" class="btn btn-primary mt-auto" data-bs-toggle="modal" data-bs-target="#modalSocial">
+              Ver vídeo demostrativo
+            </button>
+          </div>
+        </div>
+        
+        <div class="card m-2 border rounded shadow-sm">
+          <img src="https://thf.bing.com/th/id/R.d56e37c76011f13ca83e948df8332e06?rik=bC%2bzoVtGlGGYSw&pid=ImgRaw&r=0" class="card-img-top" alt="Cursos de Maquillaje" style="height: 220px; object-fit: cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Cursos de Maquillaje</h5>
+            <p class="card-text">Enfoque en realzar la belleza natural de forma elegante. Logra un acabado duradero, que resalte los rasgos y favorezca tanto en persona como en fotografías.</p>
+            <p class="card-text"><small class="text-body-secondary">Cursos de maquillaje profesional.</small></p>
+            <button type="button" class="btn btn-primary mt-auto" data-bs-toggle="modal" data-bs-target="#modalCursos">
+              Ver Plan de Estudio
+            </button>
+          </div>
+        </div>
+        
+        <div class="card m-2 border rounded shadow-sm">
+          <img src="https://laboratoriosorel.com/wp-content/uploads/2023/03/cuidado-de-la-piel.jpg" class="card-img-top" alt="Cuidado de la piel" style="height: 220px; object-fit: cover;">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Cuidado de la Piel</h5>
+            <p class="card-text">Prácticas y hábitos destinados a limpiar, hidratar y proteger la piel. Su objetivo principal es mantener la barrera cutánea en óptimas condiciones y prevenir el envejecimiento.</p>
+            <p class="card-text"><small class="text-body-secondary">Rutinas de Skincare personalizadas.</small></p>
+            <button type="button" class="btn btn-primary mt-auto" data-bs-toggle="modal" data-bs-target="#modalSkincare">
+              Ver Tips de Preparación
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalSocial" tabindex="-1" aria-labelledby="modalSocialLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalSocialLabel">Técnicas de Maquillaje Social</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="ratio ratio-16x9">
+              <iframe src="https://www.youtube.com/embed/NyBJTXDZfr0" title="Maquillaje Social" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalCursos" tabindex="-1" aria-labelledby="modalCursosLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalCursosLabel">Clase Muestra - Cursos Profesionales</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="ratio ratio-16x9">
+              <iframe src="https://www.youtube.com/embed/NyBJTXDZfr0" title="Cursos de Maquillaje" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalSkincare" tabindex="-1" aria-labelledby="modalSkincareLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalSkincareLabel">Preparación de la Piel Antes del Maquillaje</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="ratio ratio-16x9">
+              <iframe src="https://www.youtube.com/embed/NyBJTXDZfr0" title="Cuidado de la Piel" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
